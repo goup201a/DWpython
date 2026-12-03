@@ -29,7 +29,7 @@ def debounce_control(now):
     elif time.ticks_diff(now, since) >= DEBOUNCE_MS:
             stable = raw
             
-    return stable
+    return stableticks_ms
     
 
 def button_control() :
